@@ -84,7 +84,8 @@
     "vitest": "^4.0.18"
   },
   "overrides": {
-    "glob": "^14.0.7",
-    "serialize-javascript": "^7.1.4"
+    "rimraf": {
+      "glob": "^14.0.7"
+    }
   }
 }
