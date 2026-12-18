@@ -13,4 +13,5 @@ jobs:
       - name: Call ticket reference checker
         uses: optimizely/github-action-ticket-reference-checker-public@master
         with:
-          bodyRegex: 'FSSDK-(?<ticketNumber>\d+)' 
+          bodyRegex: '\b[A-Z][A-Z0-9]+-(?<ticketNumber>\d+)\b'
+          bodyRegexFlags: 'gm'
