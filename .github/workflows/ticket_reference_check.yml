@@ -9,6 +9,7 @@ jobs:
   jira_ticket_reference_check:
     name: Check PR description has Jira number
     runs-on: ubuntu-latest
+    permissions: {}
     steps:
       - name: Call ticket reference checker
         uses: optimizely/github-action-ticket-reference-checker-public@master
