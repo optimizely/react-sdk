@@ -6,6 +6,8 @@ on:
   pull_request:
     branches: [ master ]
 
+permissions: {}
+
 jobs:
   unitTests:
     name: Run Unit Tests (Node ${{ matrix.node }})
